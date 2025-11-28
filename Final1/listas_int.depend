@@ -1,0 +1,145 @@
+# depslib dependency file v1.0
+1692133862 source:c:\users\nperez\desktop\listas_int\lista.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+
+1584205420 
+
+1584205420 source:c:\users\nperez\desktop\listas_int\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1692132787 source:c:\users\nperez\desktop\listas_int\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"nodo.h"
+
+1692132787 c:\users\nperez\desktop\listas_int\nodo.h
+
+1692133422 c:\users\nperez\desktop\listas_int\lista.h
+	"nodo.h"
+
+1714860553 source:c:\users\nico_\desktop\listas_int\main.c
+	<stdio.h>
+	<stdlib.h>
+	"persona.h"
+	"lista.h"
+
+1714861022 c:\users\nico_\desktop\listas_int\lista.h
+	"nodo.h"
+
+1714859610 c:\users\nico_\desktop\listas_int\nodo.h
+
+1714859935 source:c:\users\nico_\desktop\listas_int\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"nodo.h"
+
+1714861106 source:c:\users\nico_\desktop\listas_int\lista.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+
+1714860887 source:c:\users\nico_\desktop\listas_int\persona.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"persona.h"
+
+1714860887 "
+
+1714860887 c:\users\nico_\desktop\listas_int\persona.h
+
+1714857508 source:/home/nykolai/Escritorio/listas_int/lista.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+
+1714857424 /home/nykolai/Escritorio/listas_int/lista.h
+	"nodo.h"
+
+1714856012 /home/nykolai/Escritorio/listas_int/nodo.h
+
+1714856336 source:/home/nykolai/Escritorio/listas_int/nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"nodo.h"
+
+1720927066 source:/home/nykolai/Escritorio/listas_int/cine.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"cine.h"
+
+1720927066 /home/nykolai/Escritorio/listas_int/cine.h
+
+1720926944 source:/home/nykolai/Escritorio/listas_int/persona.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"persona.h"
+
+1720926944 /home/nykolai/Escritorio/listas_int/persona.h
+
+1720927066 source:/home/nykolai/Escritorio/listas_int/sala.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"sala.h"
+
+1720927066 /home/nykolai/Escritorio/listas_int/sala.h
+
+1764367097 source:c:\users\angel\desktop\listas_int\cine.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"cine.h"
+	"lista.h"
+
+1764366693 c:\users\angel\desktop\listas_int\cine.h
+	"sala.h"
+
+1714857424 c:\users\angel\desktop\listas_int\lista.h
+	"nodo.h"
+
+1714856012 c:\users\angel\desktop\listas_int\nodo.h
+
+1764365224 source:c:\users\angel\desktop\listas_int\lista.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+
+1764367729 source:c:\users\angel\desktop\listas_int\main.c
+	<stdio.h>
+	<stdlib.h>
+	"cine.h"
+	"sala.h"
+	"persona.h"
+	"lista.h"
+
+1764367097 c:\users\angel\desktop\listas_int\sala.h
+	"lista.h"
+	"persona.h"
+
+1764368152 c:\users\angel\desktop\listas_int\persona.h
+	"lista.h"
+
+1714856336 source:c:\users\angel\desktop\listas_int\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"nodo.h"
+
+1764368133 source:c:\users\angel\desktop\listas_int\persona.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"persona.h"
+
+1764368605 source:c:\users\angel\desktop\listas_int\sala.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"lista.h"
+	"sala.h"
+

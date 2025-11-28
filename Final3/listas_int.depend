@@ -1,0 +1,194 @@
+# depslib dependency file v1.0
+1692133862 source:c:\users\nperez\desktop\listas_int\lista.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+
+1584205420 source:c:\users\nperez\desktop\listas_int\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1692132787 source:c:\users\nperez\desktop\listas_int\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"nodo.h"
+
+1692132787 c:\users\nperez\desktop\listas_int\nodo.h
+
+1692133422 c:\users\nperez\desktop\listas_int\lista.h
+	"nodo.h"
+
+1714325196 source:c:\users\nico_\desktop\listas_int\main.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+
+1714325158 c:\users\nico_\desktop\listas_int\lista.h
+	"nodo.h"
+
+1714325158 c:\users\nico_\desktop\listas_int\nodo.h
+
+1714325158 source:c:\users\nico_\desktop\listas_int\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"nodo.h"
+
+1714325167 source:c:\users\nico_\desktop\listas_int\lista.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+
+1714933554 source:c:\users\nico_\desktop\finalmayo\listas_int\lista.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+
+1714933554 c:\users\nico_\desktop\finalmayo\listas_int\lista.h
+	"nodo.h"
+
+1714933554 c:\users\nico_\desktop\finalmayo\listas_int\nodo.h
+
+1714933554 source:c:\users\nico_\desktop\finalmayo\listas_int\main.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+
+1714933554 source:c:\users\nico_\desktop\finalmayo\listas_int\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"nodo.h"
+
+1714933933 source:c:\users\nico_\desktop\finalmayo\listas_int\estadio.c
+	<stdio.h>
+	<stdlib.h>
+	"estadio.h"
+
+1714933933 c:\users\nico_\desktop\finalmayo\listas_int\estadio.h
+
+1714934760 source:c:\users\nico_\desktop\finalmayo\listas_int\jugador.c
+	<stdio.h>
+	<stdlib.h>
+	"jugador.h"
+
+1714934760 c:\users\nico_\desktop\finalmayo\listas_int\jugador.h
+
+1714933933 source:c:\users\nico_\desktop\finalmayo\estadio.c
+	<stdio.h>
+	<stdlib.h>
+	"estadio.h"
+
+1714933933 c:\users\nico_\desktop\finalmayo\estadio.h
+
+1714934760 source:c:\users\nico_\desktop\finalmayo\jugador.c
+	<stdio.h>
+	<stdlib.h>
+	"jugador.h"
+
+1714934760 c:\users\nico_\desktop\finalmayo\jugador.h
+
+1714933554 source:c:\users\nico_\desktop\finalmayo\lista.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+
+1714933554 c:\users\nico_\desktop\finalmayo\lista.h
+	"nodo.h"
+
+1714933554 c:\users\nico_\desktop\finalmayo\nodo.h
+
+1714935151 source:c:\users\nico_\desktop\finalmayo\main.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+
+1714933554 source:c:\users\nico_\desktop\finalmayo\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"nodo.h"
+
+1764118904 source:c:\users\angel\desktop\final3\lista.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"jugador.h"
+	"lista.h"
+
+1764025653 c:\users\angel\desktop\final3\lista.h
+	"nodo.h"
+
+1714933554 c:\users\angel\desktop\final3\nodo.h
+
+1714933554 source:c:\users\angel\desktop\final3\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"nodo.h"
+
+1764118595 source:c:\users\angel\desktop\final3\estadio.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"estadio.h"
+
+1764118973 c:\users\angel\desktop\final3\estadio.h
+	"lista.h"
+	"jugador.h"
+
+1764118860 source:c:\users\angel\desktop\final3\jugador.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"jugador.h"
+
+1764119011 c:\users\angel\desktop\final3\jugador.h
+	"lista.h"
+
+1764118916 source:c:\users\angel\desktop\final3\main.c
+	<stdio.h>
+	<stdlib.h>
+	"estadio.h"
+	"jugador.h"
+	"lista.h"
+
+1764118595 source:c:\users\angel\desktop\practica_final_ayed\final3\estadio.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"estadio.h"
+
+1764118973 c:\users\angel\desktop\practica_final_ayed\final3\estadio.h
+	"lista.h"
+	"jugador.h"
+
+1764025653 c:\users\angel\desktop\practica_final_ayed\final3\lista.h
+	"nodo.h"
+
+1714933554 c:\users\angel\desktop\practica_final_ayed\final3\nodo.h
+
+1764119011 c:\users\angel\desktop\practica_final_ayed\final3\jugador.h
+	"lista.h"
+
+1764118860 source:c:\users\angel\desktop\practica_final_ayed\final3\jugador.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"jugador.h"
+
+1764118904 source:c:\users\angel\desktop\practica_final_ayed\final3\lista.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"jugador.h"
+	"lista.h"
+
+1764118916 source:c:\users\angel\desktop\practica_final_ayed\final3\main.c
+	<stdio.h>
+	<stdlib.h>
+	"estadio.h"
+	"jugador.h"
+	"lista.h"
+
+1714933554 source:c:\users\angel\desktop\practica_final_ayed\final3\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"nodo.h"
+

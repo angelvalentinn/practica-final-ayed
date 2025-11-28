@@ -1,0 +1,153 @@
+# depslib dependency file v1.0
+1748201669 source:/home/javier/Workspace/AyED/Examen/main.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+	"jugador.h"
+	"equipo.h"
+
+1748189639 source:/home/javier/Workspace/AyED/Examen/nodo.c
+	"nodo.h"
+
+1748198775 /home/javier/Workspace/AyED/Examen/nodo.h
+
+1748201418 source:/home/javier/Workspace/AyED/Examen/lista.c
+	"lista.h"
+	<stddef.h>
+
+1748201391 /home/javier/Workspace/AyED/Examen/lista.h
+	"nodo.h"
+
+1748201074 source:/home/javier/Workspace/AyED/Examen/jugador.c
+
+1748201777 source:/home/javier/Workspace/AyED/Examen/equipo.c
+	"equipo.h"
+
+1748201790 /home/javier/Workspace/AyED/Examen/equipo.h
+	"lista.h"
+	"jugador.h"
+	<stddef.h>
+
+1748199515 /home/javier/Workspace/AyED/Examen/jugador.h
+
+1748275012 source:c:\users\nperez\downloads\examen\examen\main.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+	"jugador.h"
+	"equipo.h"
+
+1748274360 c:\users\nperez\downloads\examen\examen\lista.h
+	"nodo.h"
+
+1748273914 c:\users\nperez\downloads\examen\examen\nodo.h
+
+1748274360 c:\users\nperez\downloads\examen\examen\jugador.h
+
+1748274360 c:\users\nperez\downloads\examen\examen\equipo.h
+
+1748275117 source:c:\users\nperez\downloads\examen\examen\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"nodo.h"
+
+1748273690 source:c:\users\nperez\downloads\examen\examen\lista.c
+	"lista.h"
+	<stddef.h>
+
+1748274360 source:c:\users\nperez\downloads\examen\examen\jugador.c
+	<stdio.h>
+	<stdlib.h>
+	"jugador.h"
+
+1748274360 source:c:\users\nperez\downloads\examen\examen\equipo.c
+	<stdio.h>
+	<stdlib.h>
+	"equipo.h"
+
+1763865451 source:c:\users\angel\desktop\examentema4\lista.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"lista.h"
+	"equipo.h"
+
+1763863997 c:\users\angel\desktop\examentema4\lista.h
+	"nodo.h"
+
+1748273914 c:\users\angel\desktop\examentema4\nodo.h
+
+1763865472 source:c:\users\angel\desktop\examentema4\main.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+	"jugador.h"
+	"equipo.h"
+
+1763861961 c:\users\angel\desktop\examentema4\jugador.h
+	"lista.h"
+
+1763864077 c:\users\angel\desktop\examentema4\equipo.h
+
+1748275117 source:c:\users\angel\desktop\examentema4\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"nodo.h"
+
+1763862176 source:c:\users\angel\desktop\examentema4\jugador.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"lista.h"
+	"jugador.h"
+	"equipo.h"
+
+1763863917 source:c:\users\angel\desktop\examentema4\equipo.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"equipo.h"
+
+1763863917 source:c:\users\angel\desktop\practica_final_ayed\examentema4\equipo.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"equipo.h"
+
+1763864077 c:\users\angel\desktop\practica_final_ayed\examentema4\equipo.h
+
+1763862176 source:c:\users\angel\desktop\practica_final_ayed\examentema4\jugador.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"lista.h"
+	"jugador.h"
+	"equipo.h"
+
+1763863997 c:\users\angel\desktop\practica_final_ayed\examentema4\lista.h
+	"nodo.h"
+
+1748273914 c:\users\angel\desktop\practica_final_ayed\examentema4\nodo.h
+
+1763861961 c:\users\angel\desktop\practica_final_ayed\examentema4\jugador.h
+	"lista.h"
+
+1763865451 source:c:\users\angel\desktop\practica_final_ayed\examentema4\lista.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"lista.h"
+	"equipo.h"
+
+1763865472 source:c:\users\angel\desktop\practica_final_ayed\examentema4\main.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+	"jugador.h"
+	"equipo.h"
+
+1748275117 source:c:\users\angel\desktop\practica_final_ayed\examentema4\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"nodo.h"
+

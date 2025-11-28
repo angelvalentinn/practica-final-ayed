@@ -1,0 +1,53 @@
+# depslib dependency file v1.0
+1763934710 source:c:\users\angel\desktop\practica_final_ayed\final2\main.c
+	<stdio.h>
+	<stdlib.h>
+	"aeropuerto.h"
+	"pasajero.h"
+	"avion.h"
+
+1763934476 source:c:\users\angel\desktop\practica_final_ayed\final2\avion.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"avion.h"
+
+1763934452 c:\users\angel\desktop\practica_final_ayed\final2\avion.h
+	"pasajero.h"
+	"lista.h"
+
+1763934433 c:\users\angel\desktop\practica_final_ayed\final2\lista.h
+	"nodo.h"
+
+1763926884 c:\users\angel\desktop\practica_final_ayed\final2\nodo.h
+
+1763934433 source:c:\users\angel\desktop\practica_final_ayed\final2\lista.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+	"avion.h"
+
+1763934433 source:c:\users\angel\desktop\practica_final_ayed\final2\aeropuerto.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"aeropuerto.h"
+
+1763932444 c:\users\angel\desktop\practica_final_ayed\final2\aeropuerto.h
+	"lista.h"
+	"avion.h"
+
+1763926874 source:c:\users\angel\desktop\practica_final_ayed\final2\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"nodo.h"
+
+1763934331 source:c:\users\angel\desktop\practica_final_ayed\final2\pasajero.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"pasajero.h"
+
+1763934330 c:\users\angel\desktop\practica_final_ayed\final2\pasajero.h
+	"lista.h"
+
