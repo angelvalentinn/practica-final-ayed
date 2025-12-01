@@ -1,0 +1,40 @@
+# depslib dependency file v1.0
+1764461333 source:c:\users\angel\desktop\practica_final_ayed\final5\cola.c
+	<stdio.h>
+	<stdlib.h>
+	"cola.h"
+	"nodo.h"
+
+1764464024 source:c:\users\angel\desktop\practica_final_ayed\final5\lista.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+	"nodo.h"
+
+1764463993 source:c:\users\angel\desktop\practica_final_ayed\final5\persona.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"persona.h"
+
+1764463219 c:\users\angel\desktop\practica_final_ayed\final5\persona.h
+	"lista.h"
+
+1764460624 source:c:\users\angel\desktop\practica_final_ayed\final5\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"nodo.h"
+
+1764460584 c:\users\angel\desktop\practica_final_ayed\final5\nodo.h
+
+1764464050 source:c:\users\angel\desktop\practica_final_ayed\final5\main.c
+	<stdio.h>
+	<stdlib.h>
+	"persona.h"
+	"lista.h"
+	"cola.h"
+
+1764462662 c:\users\angel\desktop\practica_final_ayed\final5\lista.h
+
+1764460680 c:\users\angel\desktop\practica_final_ayed\final5\cola.h
+

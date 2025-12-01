@@ -1,0 +1,43 @@
+# depslib dependency file v1.0
+1764531079 source:c:\users\angel\desktop\practica_final_ayed\final6\duenio.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"duenio.h"
+	"vivienda.h"
+	"nodo.h"
+
+1764534618 source:c:\users\angel\desktop\practica_final_ayed\final6\main.c
+	<stdio.h>
+	<stdlib.h>
+	"duenio.h"
+	"vivienda.h"
+
+1764528703 c:\users\angel\desktop\practica_final_ayed\final6\duenio.h
+	"lista.h"
+
+1764528698 c:\users\angel\desktop\practica_final_ayed\final6\vivienda.h
+	"lista.h"
+
+1764524878 source:c:\users\angel\desktop\practica_final_ayed\final6\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"nodo.h"
+
+1764524879 c:\users\angel\desktop\practica_final_ayed\final6\nodo.h
+
+1764528699 source:c:\users\angel\desktop\practica_final_ayed\final6\vivienda.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"vivienda.h"
+
+1764534570 source:c:\users\angel\desktop\practica_final_ayed\final6\lista.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+	"vivienda.h"
+
+1764531094 c:\users\angel\desktop\practica_final_ayed\final6\lista.h
+	"nodo.h"
+
